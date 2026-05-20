@@ -1,0 +1,42 @@
+# ═══════════════════════════════════════════════════════════
+#  LinguaAI — Multilingual Translation System
+#  requirements.txt
+# ═══════════════════════════════════════════════════════════
+
+# ── Core Framework ──────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── NLP & Language Detection ────────────────────────────────
+langdetect>=1.0.9
+nltk>=3.8.1
+
+# ── ML / Transformers ───────────────────────────────────────
+transformers>=4.38.0
+torch>=2.2.0                  # CPU version; use torch+cu118 for GPU
+sentencepiece>=0.1.99         # Required by MarianMT tokenizer
+sacremoses>=0.0.53            # Tokenizer for MarianMT
+
+# ── Translation API Fallback ────────────────────────────────
+deep-translator>=1.11.4
+
+# ── Text-to-Speech ──────────────────────────────────────────
+gTTS>=2.5.1
+
+# ── Speech-to-Text ──────────────────────────────────────────
+SpeechRecognition>=3.10.1
+pydub>=0.25.1                 # For audio format conversion
+
+# ── PDF Handling ────────────────────────────────────────────
+pdfplumber>=0.10.3
+PyPDF2>=3.0.1
+
+# ── OCR ─────────────────────────────────────────────────────
+pytesseract>=0.3.10           # Also requires: sudo apt install tesseract-ocr
+Pillow>=10.2.0
+
+# ── Grammar Checking ────────────────────────────────────────
+language-tool-python>=2.7.1   # Requires Java 8+
+
+# ── Data & Utilities ────────────────────────────────────────
+pandas>=2.1.0
+numpy>=1.26.0
